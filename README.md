@@ -287,16 +287,7 @@ Dieses Projekt ist unter der MIT Lizenz lizenziert - siehe [LICENSE](LICENSE) f�
 - Nicht für Production ohne HTTPS Reverse Proxy verwenden
 - API-Key sicher aufbewahren!
 
-## 🐛 Issues
-
-Bugs oder Feature-Requests? [Erstelle ein Issue](https://github.com/elbaronn/discord-bot-api/issues)
-
-## 📞 Support
-
-- 📖 [Dokumentation](https://github.com/elbaronn/discord-bot-api/wiki)
-- 💬 [Discord.js Guide](https://discordjs.guide)
-- 🔧 [Discord Developer Portal](https://discord.com/developers/applications)
-
----
 
 Made with ❤️ using Discord.js and Express
+by Elbaronn
+

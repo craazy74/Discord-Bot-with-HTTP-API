@@ -1,0 +1,41 @@
+{
+  "name": "discord-bot-api",
+  "version": "1.0.0",
+  "description": "Discord Bot with HTTP REST API for role management. Manage Discord roles programmatically via secure HTTP endpoints.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [
+    "discord",
+    "discord-bot",
+    "discord-api",
+    "bot",
+    "api",
+    "rest-api",
+    "roles",
+    "role-management",
+    "express",
+    "discord.js"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/elbaronn/discord-bot-api.git"
+  },
+  "bugs": {
+    "url": "https://github.com/elbaronn/discord-bot-api/issues"
+  },
+  "homepage": "https://github.com/elbaronn/discord-bot-api#readme",
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "express": "^4.18.2",
+    "dotenv": "^16.3.1"
+  }
+}
